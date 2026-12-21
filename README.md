@@ -30,6 +30,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Apollo AI](https://www.apollo.io/ai) - Combines prospect data and buying signals to suggest next steps for a sales team.
 - [Claygent](https://www.clay.com/claygent) - Researches companies on the web and returns structured findings for use in a sales workflow.
 - [Regie.ai](https://regie.ai/) - Finds relevant events at target companies and uses them to draft timely outreach.
+- [Leadsets](https://www.leadsets.ai) - Gives AI agents B2B people and company data through a REST API and remote MCP server, with search, enrichment and work email verification.
 
 ## Customer Support
 
